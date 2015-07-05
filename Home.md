@@ -25,3 +25,21 @@
 * Links: 
 * Photos:
 
+### July
+#####  03-07-2015 - 04-07-2015
+* Event: SJIT GLUG Inaugural Workshop 
+* Speakers: 
+* Links:
+* Photos: 
+
+#####  05-07-2015
+* Event: SWIFT Sunday Meetup
+* Speakers:
+* Links:
+* Photos:
+
+##### 05-07-2015
+* Event: FSFTN Tech Weekend Meetup (FTW Meetup) on Ruby 
+* Speakers:
+* Links:
+* Photos:
