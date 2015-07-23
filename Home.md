@@ -10,8 +10,8 @@
 ##### 21-06-15
 * Event:  GNU/linux Install fest, Shell scripting and Git
 * Speakers: Srravya and Senthil
-* Links: 
-* Photos: 
+* Links: http://discuss.fsftn.org/t/summer-camp-follow-up-session/378
+* Photos: http://s902.photobucket.com/user/fsftn/library/2015/Summer%20Camp%202015%20Follow%20up%20session?sort=3&page=1
 
 #####  28-06-2015 
 * Event: Cryptoparty
