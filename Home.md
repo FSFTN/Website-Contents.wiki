@@ -48,7 +48,7 @@
 #####  12-07-2015
 * Event: SWIFT Sunday Meetup - Installation 
 * Speakers: Ditty Mathew
-* Links: 
+* Links: http://discuss.fsftn.org/t/gnu-linux-os-installation-session-on-12-07-2015/441
 * Photos: https://m.flickr.com/#/photos/133959926@N05/sets/72157655841233418/
 
 ##### 15-07-2015
