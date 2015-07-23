@@ -62,3 +62,10 @@
 * Speakers: Collaborative Participation
 * Links: http://discuss.fsftn.org/t/taking-part-in-wiki-marathon/412
 * Photos: 
+
+
+##### 19-07-2015
+* Event: Volunteer meet for FSMI National Conference  
+* Speakers: Discussion
+* Links: 
+* Photos: 
