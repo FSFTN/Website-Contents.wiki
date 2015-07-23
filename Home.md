@@ -40,8 +40,8 @@
 
 ##### 05-07-2015
 * Event: FSFTN Tech Weekend Meetup (FTW Meetup) on Ruby 
-* Speakers:
-* Links:
+* Speakers: Devakumar MJ
+* Links: http://discuss.fsftn.org/t/ftw-report-summer-camp-follow-up-session/425
 * Photos:
 
 ##### 15-07-2015
