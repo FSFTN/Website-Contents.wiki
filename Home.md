@@ -44,6 +44,13 @@
 * Links: http://discuss.fsftn.org/t/ftw-report-summer-camp-follow-up-session/425
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655590523135
 
+
+#####  12-07-2015
+* Event: SWIFT Sunday Meetup - Installation 
+* Speakers: Ditty Mathew
+* Links: 
+* Photos: 
+
 ##### 15-07-2015
 * Event: GLUG Inauguration at Jeppiaar Institute Of Technology (JIT) 
 * Speakers: Raj Anand, Prasanth Radhakrishnan
