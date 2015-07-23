@@ -29,7 +29,7 @@
 #####  03-07-2015 - 04-07-2015
 * Event: GLUG Inaugural Workshop at St. Josephs' Institute of Technology (SJIT) 
 * Speakers: Welkin, Balaji, Srravya, Aravind, Shanthakumar
-* Links:
+* Links: http://sjitglug.tumblr.com/post/123384077282/sjit-glug-inauguration
 * Photos: 
 
 #####  05-07-2015
