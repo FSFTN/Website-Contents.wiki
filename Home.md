@@ -42,7 +42,7 @@
 * Event: FSFTN Tech Weekend Meetup (FTW Meetup) on Ruby 
 * Speakers: Devakumar MJ
 * Links: http://discuss.fsftn.org/t/ftw-report-summer-camp-follow-up-session/425
-* Photos:
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655590523135
 
 ##### 15-07-2015
 * Event: GLUG Inauguration at Jeppiaar Institute Of Technology (JIT) 
