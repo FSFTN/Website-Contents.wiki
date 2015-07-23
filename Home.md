@@ -27,7 +27,7 @@
 
 ### July
 #####  03-07-2015 - 04-07-2015
-* Event: SJIT GLUG Inaugural Workshop 
+* Event: GLUG Inaugural Workshop at St. Josephs' Institute of Technology (SJIT) 
 * Speakers: Welkin, Balaji, Srravya, Aravind, Shanthakumar
 * Links:
 * Photos: 
@@ -43,3 +43,9 @@
 * Speakers:
 * Links:
 * Photos:
+
+##### 15-07-2015
+* Event: GLUG Inauguration at Jeppiaar Institute Of Technology (JIT) 
+* Speakers: Raj Anand, Prasanth Radhakrishnan
+* Links: https://jitglug.wordpress.com/category/functions/
+* Photos: https://jitglug.wordpress.com/2015/07/15/inauguration-photos/
