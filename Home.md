@@ -49,7 +49,7 @@
 * Event: SWIFT Sunday Meetup - Installation 
 * Speakers: Ditty Mathew
 * Links: 
-* Photos: 
+* Photos: https://m.flickr.com/#/photos/133959926@N05/sets/72157655841233418/
 
 ##### 15-07-2015
 * Event: GLUG Inauguration at Jeppiaar Institute Of Technology (JIT) 
