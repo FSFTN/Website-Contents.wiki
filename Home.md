@@ -28,7 +28,7 @@
 ### July
 #####  03-07-2015 - 04-07-2015
 * Event: SJIT GLUG Inaugural Workshop 
-* Speakers: 
+* Speakers: Welkin, Balaji, Srravya, Aravind, Shanthakumar
 * Links:
 * Photos: 
 
