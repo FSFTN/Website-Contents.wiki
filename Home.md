@@ -56,3 +56,9 @@
 * Speakers: Raj Anand, Prasanth Radhakrishnan
 * Links: https://jitglug.wordpress.com/category/functions/
 * Photos: https://jitglug.wordpress.com/2015/07/15/inauguration-photos/
+
+##### 19-07-2015
+* Event: Tamil Wikipedia Edit-a-thon  
+* Speakers: Collaborative Participation
+* Links: http://discuss.fsftn.org/t/taking-part-in-wiki-marathon/412
+* Photos: 
