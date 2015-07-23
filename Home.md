@@ -33,8 +33,8 @@
 * Photos: 
 
 #####  05-07-2015
-* Event: SWIFT Sunday Meetup
-* Speakers:
+* Event: SWIFT Sunday Meetup - Inkscape
+* Speakers: Nappinai, Srravya
 * Links: http://discuss.fsftn.org/t/inkscape-meetup-on-05-07-2015/419
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157653257581653
 
