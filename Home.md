@@ -60,8 +60,8 @@
 ##### 19-07-2015
 * Event: Tamil Wikipedia Edit-a-thon  
 * Speakers: Collaborative Participation
-* Links: https://ta.wikipedia.org/wiki/விக்கிப்பீடியா:விக்கி_மாரத்தான்_2015#.E0.AE.A4.E0.AE.AE.E0.AE.BF.E0.AE.B4.E0.AF.8D.E0.AE.A8.E0.AE.BE.E0.AE.9F.E0.AF.81_.E0.AE.95.E0.AE.9F.E0.AF.8D.E0.AE.9F.E0.AE.B1.E0.AF.8D.E0.AE.B1_.E0.AE.AE.E0.AF.86.E0.AE.A9.E0.AF.8D.E0.AE.AA.E0.AF.8A.E0.AE.B0.E0.AF.81.E0.AE.B3.E0.AF.8D_.E0.AE.85.E0.AE.B1.E0.AE.95.E0.AF.8D.E0.AE.95.E0.AE.9F.E0.AF.8D.E0.AE.9F.E0.AE.B3.E0.AF.88_.E0.AE.85.E0.AE.B2.E0.AF.81.E0.AE.B5.E0.AE.B2.E0.AE.95.E0.AE.AE.E0.AF.8Dhttp://discuss.fsftn.org/t/taking-part-in-wiki-marathon/412
-* Photos: 
+* Links: https://ta.wikipedia.org/wiki/விக்கிப்பீடியா:விக்கி_மாரத்தான்_2015#.E0.AE.A4.E0.AE.AE.E0.AE.BF.E0.AE.B4.E0.AF.8D.E0.AE.A8.E0.AE.BE.E0.AE.9F.E0.AF.81_.E0.AE.95.E0.AE.9F.E0.AF.8D.E0.AE.9F.E0.AE.B1.E0.AF.8D.E0.AE.B1_.E0.AE.AE.E0.AF.86.E0.AE.A9.E0.AF.8D.E0.AE.AA.E0.AF.8A.E0.AE.B0.E0.AF.81.E0.AE.B3.E0.AF.8D_.E0.AE.85.E0.AE.B1.E0.AE.95.E0.AF.8D.E0.AE.95.E0.AE.9F.E0.AF.8D.E0.AE.9F.E0.AE.B3.E0.AF.88_.E0.AE.85.E0.AE.B2.E0.AF.81.E0.AE.B5.E0.AE.B2.E0.AE.95.E0.AE.AE.E0.AF.8D
+* Photos: http://discuss.fsftn.org/t/taking-part-in-wiki-marathon/412
 
 
 ##### 19-07-2015
