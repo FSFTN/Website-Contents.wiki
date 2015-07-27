@@ -73,3 +73,15 @@
 * Speakers:
 * Links: http://discuss.fsftn.org/t/git-meetup-on-july-26-2015/446
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655993783398
+
+#####  26-07-2015
+* Event: FSFTN Tech Weekend Meetup (FTW Meetup) on WordPress 
+* Speakers: Aravinth Karthik
+* Links: 
+* Photos: 
+
+##### 26-07-2015
+* Event: GLUG Inauguration at Thiruvannamalai 
+* Speakers: Thamarai, Mugunthan
+* Links: 
+* Photos: 
