@@ -81,7 +81,7 @@
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655998366900 
 
 ##### 26-07-2015
-* Event: GLUG Inauguration at Thiruvannamalai 
+* Event: GLUG meet-up at Thiruvannamalai 
 * Speakers: Thamarai, Mugunthan
 * Links: 
 * Photos: 
