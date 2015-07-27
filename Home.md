@@ -44,7 +44,6 @@
 * Links: http://discuss.fsftn.org/t/ftw-report-summer-camp-follow-up-session/425
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655590523135
 
-
 #####  12-07-2015
 * Event: SWIFT Sunday Meetup - Installation 
 * Speakers: Ditty Mathew
@@ -63,9 +62,14 @@
 * Links: http://bit.ly/1GGC0nb
 * Photos: http://discuss.fsftn.org/t/taking-part-in-wiki-marathon/412
 
-
 ##### 19-07-2015
 * Event: Volunteer meet for FSMI National Conference  
 * Speakers: Discussion
 * Links: 
 * Photos: 
+
+#####  26-07-2015
+* Event: SWIFT Sunday Meetup - Git 
+* Speakers:
+* Links: http://discuss.fsftn.org/t/git-meetup-on-july-26-2015/446
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655993783398
