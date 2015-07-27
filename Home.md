@@ -78,7 +78,7 @@
 * Event: FSFTN Tech Weekend Meetup (FTW Meetup) on WordPress 
 * Speakers: Aravinth Karthik
 * Links: 
-* Photos: 
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655998366900 
 
 ##### 26-07-2015
 * Event: GLUG Inauguration at Thiruvannamalai 
