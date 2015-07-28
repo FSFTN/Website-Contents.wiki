@@ -83,5 +83,5 @@
 ##### 26-07-2015
 * Event: GLUG meet-up at Thiruvannamalai 
 * Speakers: Thamarai, Mugunthan
-* Links: 
+* Links: http://discuss.fsftn.org/t/skp-glug-meet-up-on-july-26-2015-thiruvanamalai/449
 * Photos: 
