@@ -70,7 +70,7 @@
 
 #####  26-07-2015
 * Event: SWIFT Sunday Meetup - Git 
-* Speakers:
+* Speakers: Collaborative 
 * Links: http://discuss.fsftn.org/t/git-meetup-on-july-26-2015/446
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157655993783398
 
