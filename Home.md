@@ -85,3 +85,9 @@
 * Speakers: Thamarai, Mugunthan
 * Links: http://discuss.fsftn.org/t/skp-glug-meet-up-on-july-26-2015-thiruvanamalai/449
 * Photos: 
+
+#####  05-08-2015 - 06-08-2015
+* Event: GLUG Inaugural Workshop at Mahendra College of Engineering
+* Speakers: Raj Anand, Mugunthan, Devakumar MJ
+* Links: 
+* Photos: 
