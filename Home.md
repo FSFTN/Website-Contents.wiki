@@ -22,7 +22,7 @@
 #####  30-06-2015 
 * Event: E-cube(paper presentation) At Meenakshi Sundarajan Engineering College
 * Speakers: Raj Anand 
-* Links: 
+* Links: http://discuss.fsftn.org/t/e-cube-a-paper-presentation-at-meenakshi-sundarajan-engineering-college/471/1
 * Photos:
 
 ### July
