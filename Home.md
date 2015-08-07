@@ -88,7 +88,7 @@
 
 ### August
 #####  05-08-2015 - 06-08-2015
-* Event: GLUG Inaugural Workshop at Mahendra Engineering College
+* Event: GLUG Inaugural Workshop at Mahendra Engineering College, Salem
 * Speakers: Raj Anand, Mugunthan, Devakumar MJ
 * Links: 
 * Photos: 
