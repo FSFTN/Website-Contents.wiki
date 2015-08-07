@@ -86,6 +86,7 @@
 * Links: http://discuss.fsftn.org/t/skp-glug-meet-up-on-july-26-2015-thiruvanamalai/449
 * Photos: 
 
+### August
 #####  05-08-2015 - 06-08-2015
 * Event: GLUG Inaugural Workshop at Mahendra Engineering College
 * Speakers: Raj Anand, Mugunthan, Devakumar MJ
