@@ -16,7 +16,7 @@
 #####  28-06-2015 
 * Event: Cryptoparty
 * Speakers: Yogesh 
-* Links: http://www.meetup.com/Free-Software-Foundation-TamilNadu/events/223463630/
+* Links: https://www.cryptoparty.in/chennai
 * Photos: https://www.flickr.com/groups/2866340@N21/
 
 #####  30-06-2015 
