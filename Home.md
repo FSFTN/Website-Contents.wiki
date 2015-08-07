@@ -66,7 +66,7 @@
 * Event: Volunteer meet for FSMI National Conference  
 * Speakers: Discussion
 * Links: 
-* Photos: 
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157656481177849
 
 #####  26-07-2015
 * Event: SWIFT Sunday Meetup - Git 
