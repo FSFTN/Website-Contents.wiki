@@ -91,7 +91,7 @@
 * Event: GLUG Inaugural Workshop at Mahendra Engineering College, Salem
 * Speakers: Raj Anand, Mugunthan, Devakumar MJ
 * Links: 
-* Photos: 
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157656882586692
 
 #####  09-08-2015
 * Event: SWIFT Sunday Meetup - OpenStreetMap Mapathon 
