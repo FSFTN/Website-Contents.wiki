@@ -92,3 +92,9 @@
 * Speakers: Raj Anand, Mugunthan, Devakumar MJ
 * Links: 
 * Photos: 
+
+#####  09-08-2015
+* Event: SWIFT Sunday Meetup - OpenStreetMap Mapathon 
+* Speakers: Collaborative 
+* Links: https://wiki.openstreetmap.org/wiki/FSFTN%27s_SWIFT_Mapathon
+* Photos: https://www.flickr.com/photos/133959926@N05/sets/72157656979423232
