@@ -98,3 +98,9 @@
 * Speakers: Collaborative 
 * Links: https://wiki.openstreetmap.org/wiki/FSFTN%27s_SWIFT_Mapathon
 * Photos: https://www.flickr.com/photos/133959926@N05/sets/72157656979423232
+
+#####  15-08-2015
+* Event: Freedom Bootcamp
+* Speakers: Devakumar, Suthir
+* Links:
+* Photos:
