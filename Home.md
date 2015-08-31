@@ -104,3 +104,9 @@
 * Speakers: Devakumar, Suthir
 * Links:
 * Photos:
+
+#####  30-08-2015
+* Event: FTW Meetup on python
+* Speakers: Mugundhan
+* Links:
+* Photos:
